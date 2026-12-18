@@ -4,6 +4,8 @@ What changed in each version, newest first. The format follows [Keep a Changelog
 
 ## Unreleased
 
+## 1.0.10 - 2026-12-18
+
 ### Changed
 
 - Documentation: the guides moved to the project's [wiki](https://github.com/hotdog-Studio/Open-Macro-Builder/wiki), and grew. The readme's sections on the configurator, updating the scripts, the layout file, the commands, your own files and the roadmap, and `docs/development.md`, `architecture.md`, `docker.md` and `releasing.md`, are wiki pages now. New pages give a reference of every field of the layout file and every command, how to write your own commands, how each version and the configurator work inside, how to add a command or a layout option, every CI stage, and the messages you may see with what to do. The readme is a short front page that links to them; `CONTRIBUTING.md`, this changelog and `powershell/README.md` stay in the repository.

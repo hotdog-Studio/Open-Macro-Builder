@@ -2,7 +2,7 @@
 
 ; *********************** SSH Functions *********************
 ; Generic SSH commands. Commands for your own servers belong in ..\..\..\local\ahk, which git
-; ignores (see the readme).
+; ignores (see Your own files in the wiki).
 
 /**
  * Starts a session saved in PuTTY, then brings a PuTTY window forward: PuTTY is started with -load and the session's name in double quotes, then up to 15 seconds are given for a PuTTY window, and the topmost one is activated, or the bottom one when a PuTTY window is already active. If no window appears in time, nothing is activated.

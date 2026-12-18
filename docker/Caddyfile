@@ -1,6 +1,6 @@
 # The web server of the configurator image, for linux/amd64 and linux/arm64.
 # It serves the built page on port 8080 over plain HTTP. A browser only lets the page open a
-# folder on https:// or on localhost, so anywhere else put your own HTTPS in front (docs/docker.md).
+# folder on https:// or on localhost, so anywhere else put your own HTTPS in front (https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Docker).
 {
 	# No admin API and no certificates: this server only hands out files.
 	admin off

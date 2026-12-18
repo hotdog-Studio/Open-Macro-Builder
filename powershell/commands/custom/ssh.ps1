@@ -1,5 +1,5 @@
 # SSH commands (ahk/commands/custom/ssh.ahk). Commands for your own servers belong in
-# local/powershell/commands, which git ignores (see the readme).
+# local/powershell/commands, which git ignores (see Your own files in the wiki).
 
 <#
 .SYNOPSIS

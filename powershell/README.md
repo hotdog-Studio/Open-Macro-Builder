@@ -30,7 +30,7 @@ Errors from macros show as a tray balloon and are appended to `%TEMP%\LayeredMac
 
 The layout is a JSON file that the AutoHotkey version reads too, so both stay in step: the file named by `$env:OMB_CONFIG`, else your own `../local/config.json` (ignored by git), else the example `../config.json`. `config.ps1` here and `../ahk/config.ahk` only load it. A test in the project's repository checks that both versions build the same layout from the example and from your own file.
 
-Your own commands go in `../local/powershell/commands`, which is loaded after `commands/`, and, in a copy of the repository, their tests in `../local/powershell/tests`. [The project's readme](https://github.com/hotdog-Studio/Open-Macro-Builder#your-own-layout-and-commands) describes the `local` folder; it is in the repository, not in a folder the configurator set up.
+Your own commands go in `../local/powershell/commands`, which is loaded after `commands/`, and, in a copy of the repository, their tests in `../local/powershell/tests`. The wiki's [Your own files](https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Your-Own-Files) page describes the `local` folder; it is in the repository, not in a folder the configurator set up.
 
 ```json
 {
@@ -153,7 +153,7 @@ The end-to-end test is left out of all three, and runs alone:
 powershell -NoProfile -File powershell\tests\run.ps1 -EndToEnd
 ```
 
-It starts the real macropad, this version and the AutoHotkey one in turn, presses the macro keys and checks what every command did (see "The end-to-end test" in `docs/development.md`). It flashes more than the unit tests, at most three changes of the screen a second; the list of what it opens, moves and shows is under "The end-to-end test" in `docs/development.md`. It stops any macropad that runs and starts it again at the end, as it was started; the macropads it tests start from a copy that leaves out your own commands in `local/`. It needs AutoHotkey v2 and Python, and skips itself without AutoHotkey (under `-Ci` it fails instead). CI runs it on every branch, on the Windows agent with a real desktop; a case whose need that desktop does not meet (a second monitor, for example) does not run there, and the run's last lines name each case that did not run, with the reason.
+It starts the real macropad, this version and the AutoHotkey one in turn, presses the macro keys and checks what every command did (see [the end-to-end test](https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Testing#the-end-to-end-test) in the wiki). It flashes more than the unit tests, at most three changes of the screen a second; the list of what it opens, moves and shows is on the same page. It stops any macropad that runs and starts it again at the end, as it was started; the macropads it tests start from a copy that leaves out your own commands in `local/`. It needs AutoHotkey v2 and Python, and skips itself without AutoHotkey (under `-Ci` it fails instead). CI runs it on every branch, on the Windows agent with a real desktop; a case whose need that desktop does not meet (a second monitor, for example) does not run there, and the run's last lines name each case that did not run, with the reason.
 
 `tests/tools/spike-hotkeys.ps1`, `tests/tools/spike-inputhook.ps1` and `tests/tools/preview-overlay.ps1` are manual checks for the hotkeys and the overlay. They are in the project's repository only: a folder the configurator sets up does not get `tests/`.
 

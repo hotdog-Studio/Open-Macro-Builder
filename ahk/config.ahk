@@ -31,10 +31,11 @@
 ; one): the OMB_CONFIG environment variable when set, else ..\local\config.json (your own layout,
 ; ignored by git) when it exists, else the example ..\config.json. Edit that file, not this one:
 ;   "fn" and "keys"   the function key and macro keys: key name, row, col, optional width/height
-;   "layers"          one per macro key: title, icon (folder in ..\img) and macros; null skips a
-;                     layer, "disabled": true keeps a layer in the file without using a key
-;   "macros"          one per macro key: action (a command function name), name, description and
-;                     an optional icon; null skips a key
+;   "layers"          one per macro key: title, icon (an icon set in ..\local\img, else ..\img) and
+;                     macros; null skips a layer, "disabled": true keeps a layer in the file
+;                     without using a key
+;     "macros"        in each layer, one per macro key: action (a command function name), name,
+;                     description and an optional icon; null skips a key
 ;   "default", "showFn", "showMacroMarkers", "showLabels", "useMacroIcons", "iconAction"
 ;                     the Layout options
 ;   "hotkeys", "hotstrings"  optional extra hotkeys and hotstrings (see RegisterConfigHotkeys)

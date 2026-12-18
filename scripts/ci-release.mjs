@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// The Jenkins Release stage's decision and its git and GitHub steps (docs/releasing.md).
+// The Jenkins Release stage's decision and its git and GitHub steps (https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Releasing).
 //
 //   node scripts/ci-release.mjs --check          exit 0 when BRANCH_NAME releases, 3 with the reason when not
 //   node scripts/ci-release.mjs tag              make the tag v<VERSION> on HEAD and push it

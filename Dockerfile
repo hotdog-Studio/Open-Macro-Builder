@@ -6,7 +6,7 @@
 #
 # The image holds only the built page and a web server; the page carries the starter copy of the
 # scripts and icons. The macropad itself (AutoHotkey or PowerShell) runs on Windows, never in the
-# image. See docs/docker.md.
+# image. See https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Docker.
 
 # The page is the same on every architecture, so it is built once, on the machine doing the build.
 FROM --platform=$BUILDPLATFORM node:24-alpine AS build

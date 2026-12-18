@@ -155,7 +155,7 @@ Describe 'Invoke-Macro' {
         } finally { Remove-Module $module; Remove-Variable OmbModuleRan -Scope Global -ErrorAction SilentlyContinue }
     }
 }
-# The end-to-end test's command log (docs\development.md): a macropad the test started writes a line
+# The end-to-end test's command log (the wiki's Testing page, https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Testing): a macropad the test started writes a line
 # when a command starts, and one when it has finished or failed, as the AutoHotkey version does.
 Describe 'The command log of the end-to-end test' {
     BeforeAll {

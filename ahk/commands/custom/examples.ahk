@@ -2,7 +2,7 @@
 
 ; *********************** Example Functions *********************
 ; Small, generic commands to copy from. Your own commands belong in ..\..\..\local\ahk, which git
-; ignores (see the readme), so personal paths, hosts and accounts stay on your PC.
+; ignores (see Your own files in the wiki), so personal paths, hosts and accounts stay on your PC.
 
 /**
  * Example: opens a website in Google Chrome, reusing a running Chrome.

@@ -1,8 +1,13 @@
 # Changelog
 
-What changed in each version, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions are `MAJOR.MINOR.PATCH`. `PATCH` counts releases, and every green build of `develop` is one, so a patch release can add a feature or remove a command, and its entry says so. [docs/releasing.md](docs/releasing.md) has the scheme.
+What changed in each version, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions are `MAJOR.MINOR.PATCH`. `PATCH` counts releases, and every green build of `develop` is one, so a patch release can add a feature or remove a command, and its entry says so. The wiki's [Releasing](https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Releasing) page has the scheme.
 
 ## Unreleased
+
+### Changed
+
+- Documentation: the guides moved to the project's [wiki](https://github.com/hotdog-Studio/Open-Macro-Builder/wiki), and grew. The readme's sections on the configurator, updating the scripts, the layout file, the commands, your own files and the roadmap, and `docs/development.md`, `architecture.md`, `docker.md` and `releasing.md`, are wiki pages now. New pages give a reference of every field of the layout file and every command, how to write your own commands, how each version and the configurator work inside, how to add a command or a layout option, every CI stage, and the messages you may see with what to do. The readme is a short front page that links to them; `CONTRIBUTING.md`, this changelog and `powershell/README.md` stay in the repository.
+- The comments that pointed to the old documents point to the wiki, among them those of `ahk/commands/custom/examples.ahk` and `ssh.ahk` and their PowerShell twins, which a folder the configurator set up has. The header of `ahk/config.ahk` no longer lists `macros` as a top-level field of the layout: macros are in each layer.
 
 ## 1.0.9 - 2026-11-27
 

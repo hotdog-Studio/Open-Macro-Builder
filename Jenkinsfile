@@ -31,7 +31,7 @@
 // `omb-github`: a GitHub user and a token that may write this repository's contents (releases) and
 // write packages (ghcr.io). Without it a develop build ends UNSTABLE and publishes nothing.
 //
-// VERSION AND RELEASE (docs/releasing.md): every build has a MAJOR.MINOR.PATCH number from
+// VERSION AND RELEASE (https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Releasing): every build has a MAJOR.MINOR.PATCH number from
 // scripts/ci-version.mjs. MAJOR.MINOR is the version in configurator/package.json; PATCH counts
 // the v* git tags. A green build of develop is a release: the Release stage pushes the tag
 // v<version> FIRST, then the two Linux images and their shared tags, then the GitHub release with
@@ -181,7 +181,7 @@ node {
         if (verdict != 0 && verdict != 3) { error "scripts/ci-release.mjs --check failed (exit ${verdict})" }
         releasing = (verdict == 0)
         // A release needs the heading of its version in CHANGELOG.md and nothing left under
-        // Unreleased: a build without them stops here and takes no number (docs/releasing.md).
+        // Unreleased: a build without them stops here and takes no number (https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Releasing).
         // The version was checked above to be digits and dots, so it is safe in the command.
         if (releasing) {
             def changelog = sh(returnStatus: true, script: "mkdir -p results && VERSION=${version} node scripts/ci-release.mjs changelog 2>results/changelog-problem.txt")
@@ -426,7 +426,7 @@ node {
             } finally {
                 catchError(buildResult: 'FAILURE', stageResult: 'FAILURE', message: 'the clean-up after the configurator tests failed') {
                     // What it could not stop is listed again after a moment and fails the step, so that
-                    // this catchError marks the build failed (docs/releasing.md).
+                    // this catchError marks the build failed (https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Releasing).
                     powershell '''
                         $root = $env:WORKSPACE.TrimEnd([char]92) + [char]92
                         $leftBehind = {

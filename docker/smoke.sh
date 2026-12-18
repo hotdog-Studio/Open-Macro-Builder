@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# Starts a configurator image the locked-down way docs/docker.md recommends and checks that it
+# Starts a configurator image the locked-down way the wiki's Docker page (https://github.com/hotdog-Studio/Open-Macro-Builder/wiki/Docker) recommends and checks that it
 # serves the page. The checks run inside the container, so no port is published and the script
 # works on a build agent that is itself a container.
 #

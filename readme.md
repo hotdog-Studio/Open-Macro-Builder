@@ -98,4 +98,4 @@ The original AutoHotkey version was written by hand by the maintainer. Most of w
 
 ## License
 
-[GNU General Public License v3](LICENSE). Made by [hotdog Studio](https://hotdog.studio).
+[GNU General Public License v3](LICENSE). Made by [hotdog Studio](https://hotdog.studio). Its page there: [hotdog.studio/projects/open-macro-builder](https://hotdog.studio/projects/open-macro-builder).

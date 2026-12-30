@@ -4,6 +4,12 @@ What changed in each version, newest first. The format follows [Keep a Changelog
 
 ## Unreleased
 
+## 1.0.11 - 2026-12-30
+
+### Changed
+
+- Documentation: the readme links to the project's page on [hotdog.studio](https://hotdog.studio/projects/open-macro-builder), which has pictures of the configurator and the overlay.
+
 ## 1.0.10 - 2026-12-18
 
 ### Changed
